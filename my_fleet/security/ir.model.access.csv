@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_my_fleet_driver_user,access_my_fleet_driver_user,model_my_fleet_driver,my_fleet.fleet_user_group,1,0,0,0
+access_my_fleet_driver_manager,access_my_fleet_driver_manager,model_my_fleet_driver,my_fleet.fleet_manager_group,1,1,1,1
+access_my_fleet_vehicle_user,access_my_fleet_vehicle_user,model_my_fleet_vehicle,my_fleet.fleet_user_group,1,0,0,0
+access_my_fleet_vehicle_manager,access_my_fleet_vehicle_manager,model_my_fleet_vehicle,my_fleet.fleet_manager_group,1,1,1,1
+access_my_fleet_trip_user,access_my_fleet_trip_user,model_my_fleet_trip,my_fleet.fleet_user_group,1,0,0,0
+access_my_fleet_trip_manager,access_my_fleet_trip_manager,model_my_fleet_trip,my_fleet.fleet_manager_group,1,1,1,1

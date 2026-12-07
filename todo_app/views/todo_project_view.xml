@@ -1,0 +1,60 @@
+
+<odoo>
+    <record id="view_todo_project_tree" model="ir.ui.view">
+        <field name="name">todo.project.tree</field>
+        <field name="model">todo.project</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="description"/>
+                <field name="progress" widget="progressbar"/>
+                <field name="deadline"/>
+                <field name="manager_id"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_todo_project_form" model="ir.ui.view">
+        <field name="name">todo.project.form</field>
+        <field name="model">todo.project</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="description"/>
+                        <field name="progress" widget="progressbar"/>
+                        <field name="deadline"/>
+                        <field name="manager_id"/>
+                    </group>
+                    <notebook>
+                        <page string="Tasks">
+                            <field name="task_ids">
+                                <tree editable="bottom">
+                                    <field name="name"/>
+                                    <field name="deadline"/>
+                                    <field name="is_done"/>
+                                    <field name="description"/>
+                                    <field name="tag_ids" widget="many2many_tags"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_todo_project" model="ir.actions.act_window">
+        <field name="name">Todo Project</field>
+        <field name="res_model">todo.project</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem
+        id="todo_project_menu"
+        name="Projects"
+        parent="todo_task_root_menu"
+        action="action_todo_project"
+    />
+</odoo>

@@ -1,0 +1,27 @@
+<odoo>
+    <menuitem
+        id="my_fleet_root_menu"
+        name="My Fleet"
+    />
+
+    <menuitem
+        id="my_fleet_vehicle_menu"
+        name="Vehicles"
+        parent="my_fleet_root_menu"
+        action="action_my_fleet_vehicle"
+    />
+
+    <menuitem
+        id="my_fleet_driver_menu"
+        name="Drivers"
+        parent="my_fleet_root_menu"
+        action="action_my_fleet_driver"
+    />
+
+    <menuitem
+        id="my_fleet_trip_menu"
+        name="Trips"
+        parent="my_fleet_root_menu"
+        action="action_my_fleet_trip"
+    />
+</odoo>

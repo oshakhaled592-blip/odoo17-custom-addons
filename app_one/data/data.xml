@@ -1,0 +1,25 @@
+<odoo>
+    <data>
+        <record id="property_01" model="property">
+             <field name="name">Property 01</field>
+            <field name="description">Description of property01</field>
+            <field name="postcode">P0001</field>
+            <field name="bedrooms">5</field>
+            <field name="date_availability">2025-01-02</field>
+        </record>
+        <record id="property_02" model="property">
+             <field name="name">Property 02</field>
+            <field name="description">Description of property01</field>
+            <field name="postcode">P0001</field>
+            <field name="bedrooms">5</field>
+            <field name="date_availability">2025-01-03</field>
+        </record>
+         <record id="property_03" model="property">
+              <field name="name">Property 03</field>
+            <field name="description">Description of property01</field>
+            <field name="postcode">P0001</field>
+            <field name="bedrooms">5</field>
+            <field name="date_availability">2025-01-04</field>
+        </record>
+    </data>
+</odoo>

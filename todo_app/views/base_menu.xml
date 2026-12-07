@@ -1,0 +1,21 @@
+<odoo>
+     <menuitem
+        id="todo_task_root_menu"
+        name="To-Do"
+    />
+
+    <menuitem
+        id="todo_task_menu"
+        name="Tasks"
+        parent="todo_task_root_menu"
+        action="action_todo_task"
+    />
+
+    <menuitem
+        id="todo_project_menu"
+        name="Projects"
+        parent="todo_task_root_menu"
+        action="action_todo_project"
+        groups="todo_app.todo_manager_group"
+    />
+</odoo>

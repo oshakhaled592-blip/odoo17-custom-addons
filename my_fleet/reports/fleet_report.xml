@@ -1,0 +1,39 @@
+<odoo>
+    <record id="action_fleet_report" model="ir.actions.report">
+            <field name="name">Fleet Report</field>
+             <field name="model">my.fleet.trip</field>
+             <field name="report_type">qweb-pdf</field>
+             <field name="report_name">my_fleet.fleet_report_template</field>
+             <field name="binding_model_id" ref="model_my_fleet_trip"/>
+             <field name="binding_type">report</field>
+    </record>
+
+    <template id="fleet_report_template">
+        <t t-call="web.html_container">
+        <t t-call="web.external_layout">
+        <t t-foreach="docs" t-as="doc">
+        <span t-esc="doc.name"/>
+            <table class="table table-sm">
+                <tr>
+                    <td>Trip Name</td>
+                    <td t-esc="doc.name"/>
+                    <td>Driver</td>
+                    <td t-esc="doc.driver_id.name"/>
+                    <td>Vehicle</td>
+                    <td t-esc="doc.vehicle_id.name"/>
+                    <td>Trip Date</td>
+                    <td t-esc="doc.trip_date"/>
+                    <td>Destination</td>
+                    <td t-esc="doc.destination"/>
+                    <td>Phone Number</td>
+                    <td t-esc="doc.phone_number"/>
+                    <td>State</td>
+                    <td t-esc="doc.state"/>
+
+                </tr>
+            </table>
+        </t>
+        </t>
+        </t>
+    </template>
+</odoo>

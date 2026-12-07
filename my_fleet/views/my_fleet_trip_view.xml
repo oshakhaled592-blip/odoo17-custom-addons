@@ -1,0 +1,53 @@
+<odoo>
+
+    <record id="view_my_fleet_trip_tree" model="ir.ui.view">
+        <field name="name">my.fleet.trip.tree</field>
+        <field name="model">my.fleet.trip</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="phone_number"/>
+                <field name="driver_id"/>
+                <field name="vehicle_id"/>
+                <field name="trip_date"/>
+                <field name="destination"/>
+                <field name="state"/>
+            </tree>
+        </field>
+    </record>
+
+
+    <record id="view_my_fleet_trip_form" model="ir.ui.view">
+        <field name="name">my.fleet.trip.form</field>
+        <field name="model">my.fleet.trip</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_start_trip" type="object" string="Start Trip" invisible="state != 'draft'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,in_progress,done"/>
+                </header>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="phone_number"/>
+                        <field name="driver_id"/>
+                        <field name="vehicle_id"/>
+                    </group>
+                    <group>
+                        <field name="trip_date"/>
+                        <field name="destination"/>
+                        <field name="state"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+
+    <record id="action_my_fleet_trip" model="ir.actions.act_window">
+        <field name="name">My Fleet Trip</field>
+        <field name="res_model">my.fleet.trip</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+</odoo>

@@ -1,0 +1,33 @@
+
+<odoo>
+    <record id="view_todo_deadline_wizard_form" model="ir.ui.view">
+        <field name="name">todo.deadline.wizard.form</field>
+        <field name="model">todo.deadline.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Update Deadline">
+                <group>
+                    <field name="new_deadline"/>
+                    <field name="reason"/>
+                </group>
+                <footer>
+                    <button name="action_update_deadline_wizard"
+                            type="object"
+                            string="Update"
+                            class="btn-primary"/>
+                    <button name="cancel"
+                            string="Cancel"
+                            special="cancel"
+                            class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_todo_deadline_wizard" model="ir.actions.act_window">
+        <field name="name">Todo Deadline Wizard</field>
+        <field name="res_model">todo.deadline.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_todo_deadline_wizard_form"/>
+        <field name="target">new</field>
+    </record>
+</odoo>

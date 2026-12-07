@@ -1,0 +1,14 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_todo_task_user,todo.task.user,model_todo_task,todo_app.todo_user_group,1,1,1,0
+access_todo_task_manager,todo.task.manager,model_todo_task,todo_app.todo_manager_group,1,1,1,1
+access_todo_deadline_wizard_user,todo.deadline.wizard.user,model_todo_deadline_wizard,todo_app.todo_user_group,1,1,1,1
+access_todo_deadline_wizard_manager,todo.deadline.wizard.manager,model_todo_deadline_wizard,todo_app.todo_manager_group,1,1,1,1
+access_todo_project_user,todo.project.user,model_todo_project,todo_app.todo_user_group,1,0,0,0
+access_todo_project_manager,todo.project.manager,model_todo_project,todo_app.todo_manager_group,1,1,1,1
+access_todo_tag_user,todo.tag.user,model_todo_tag,todo_app.todo_user_group,1,1,1,1
+access_todo_tag_manager,todo.tag.manager,model_todo_tag,todo_app.todo_manager_group,1,1,1,1
+access_res_partner_user,res.partner.user,model_res_partner,todo_app.todo_user_group,1,0,0,0
+access_res_partner_manager,res.partner.manager,model_res_partner,todo_app.todo_manager_group,1,1,1,1
+
+
+
